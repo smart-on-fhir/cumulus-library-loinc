@@ -18,7 +18,7 @@ classifiers = [
 dynamic=["version"]
 [project.optional-dependencies]
 dev = [
-    "ruff >= 0.14, < 0.15",
+    "ruff >= 0.14, < 0.18",
     "pre-commit",
 ]
 test = [
