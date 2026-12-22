@@ -20,8 +20,6 @@ dynamic=["version"]
 dev = [
     "ruff >= 0.14, < 0.15",
     "pre-commit",
-]
-test = [
     "pytest",
     "pytest-cov",
     "responses",
